@@ -8,10 +8,7 @@ A decentralized event ticketing platform where each ticket is a non-fungible tok
 - **Event Dashboard**: Browse sports, concerts, and other events
 - **NFT Tickets**: Each ticket is a unique blockchain token
 - **Smart Contracts**: Automated ticket validation and resale controls
-- **Multi-Utility**: Tickets provide access, discounts, and rewards
-- **Seat Allocation**: Revealed 2 days before event
-- **Resale Controls**: Maximum resale price limits
-- **Expiration**: Tickets automatically expire after event date
+
 
 ## 🚀 Quick Start
 
