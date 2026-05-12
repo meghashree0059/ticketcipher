@@ -1,0 +1,30 @@
+{
+  "name": "event-ticketing-system",
+  "version": "1.0.0",
+  "description": "Blockchain-based event ticketing system with NFT tickets",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ../smart-contracts && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test": "cd smart-contracts && npm test",
+    "deploy:contracts": "cd smart-contracts && npm run deploy",
+    "setup": "npm run install-all && npm run deploy:contracts"
+  },
+  "keywords": [
+    "blockchain",
+    "nft",
+    "ticketing",
+    "ethereum",
+    "solidity",
+    "react"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
+
